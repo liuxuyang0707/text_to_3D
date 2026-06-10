@@ -1,0 +1,35 @@
+{
+  "title": "Living Room: a sofa in a living room",
+  "background": "gray",
+  "scene_type": "living_room",
+  "objects": [
+    {
+      "name": "main_object",
+      "shape": "sphere",
+      "color": "blue",
+      "location": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        1.4
+      ],
+      "material": "matte",
+      "texture": "solid"
+    }
+  ],
+  "camera_location": [
+    4.1,
+    -5.4,
+    2.7
+  ],
+  "look_at": [
+    0.0,
+    0.15,
+    1.0
+  ],
+  "lighting": "soft"
+}

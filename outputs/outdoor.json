@@ -1,0 +1,52 @@
+{
+  "title": "Outdoor: a tree in the garden",
+  "background": "gray",
+  "scene_type": "outdoor",
+  "objects": [
+    {
+      "name": "trunk",
+      "shape": "cylinder",
+      "color": "brown",
+      "location": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "material": "matte",
+      "texture": "wood"
+    },
+    {
+      "name": "crown",
+      "shape": "sphere",
+      "color": "green",
+      "location": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.0
+      ],
+      "material": "matte",
+      "texture": "solid"
+    }
+  ],
+  "camera_location": [
+    4.1,
+    -5.4,
+    2.7
+  ],
+  "look_at": [
+    0.0,
+    0.15,
+    1.0
+  ],
+  "lighting": "soft"
+}

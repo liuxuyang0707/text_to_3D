@@ -1,0 +1,8 @@
+blender-5.1.2-linux-x64/
+assets/polyhaven/models/furniture/*/
+assets/polyhaven/models/furniture/download_manifest.json
+__pycache__/
+*.pyc
+.env
+outputs/*.blend
+outputs/*.blend1
